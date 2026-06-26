@@ -1,0 +1,9 @@
+{
+  "name": "happy-birthday-chello",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
